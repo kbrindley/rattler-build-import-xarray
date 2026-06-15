@@ -1,6 +1,6 @@
 .. code-block::
 
-   > conda env create --name rattler-build-0.66 --file rattler-build-0.66.yml --yes
+   > conda create --name rattler-build-0.66 --channel conda-forge "rattler-build=0.66" --yes
    > conda activate rattler-build-0.66
    (rattler-build-0.66) > rattler-build build --recipe recipe --channel conda-forge --env-isolation strict
    ...
