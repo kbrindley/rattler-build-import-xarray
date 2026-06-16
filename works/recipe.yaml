@@ -17,12 +17,10 @@ build:
     env:
       SYSTEMROOT: ${{ env.get("SYSTEMROOT", default="") }}
     content:
-      - python -c "import xarray"
+      - python -c "import asyncio"
 
 requirements:
   host:
     - python
-    - xarray
   run:
     - python >=${{ python_min }}
-    - xarray
