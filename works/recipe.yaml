@@ -1,0 +1,28 @@
+schema_version: 1
+
+context:
+  python_min: 3.10
+
+package:
+  name: temp 
+  version: 0.0.0 
+
+source:
+  path: ..
+
+build:
+  number: 0
+  noarch: python
+  script:
+    env:
+      SYSTEMROOT: ${{ env.get("SYSTEMROOT", default="") }}
+    content:
+      - python -c "import xarray"
+
+requirements:
+  host:
+    - python
+    - xarray
+  run:
+    - python >=${{ python_min }}
+    - xarray
