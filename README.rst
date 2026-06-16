@@ -2,7 +2,7 @@
 
    > conda create --name rattler-build-0.66 --channel conda-forge "rattler-build=0.66" --yes
    > conda activate rattler-build-0.66
-   (rattler-build-0.66) > rattler-build build --recipe recipe --channel conda-forge --env-isolation strict
+   (rattler-build-0.66) > rattler-build build --recipe fails --channel conda-forge --env-isolation strict
    ...
     │ ╭─ Running build script
     │ │ %SRC_DIR%>IF "" == "" (
